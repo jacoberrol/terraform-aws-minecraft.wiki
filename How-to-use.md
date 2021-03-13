@@ -4,12 +4,13 @@
 Download Terraform CLI and choose your operating system
 [Terraform CLI](https://www.terraform.io/downloads.html#)
 
-After you download Terraform run
+First, get latest terraform code using 'git clone"
+
+Make the root source folder your current directory and run
 `terraform init`
 
-Download the Terraform code above
-goto the directory of the code and run
+To see if any changes need to be applied to your infrastructure run
 `terraform plan`
 
-To check what is going to change and if you a good with the changes then run
+If you are good with changes, run terraform apply, this will make the changes to your infrastructure
 `terraform apply`
